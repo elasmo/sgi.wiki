@@ -19,7 +19,7 @@ support booting using a secondary network card.
                 SCSI Disk: scsi(0)disk(1)
 ```
 
-## Indy
+# Indy
 TODO: Fix Dallas battery, install OS
 
 Defective dallas chip (i.e. doesn't remember MAC address etc.)
@@ -43,7 +43,7 @@ Unable to execute bootp():
                     Audio: Iris Audio Processor: version A2 revision 4.1.0
 ```
 
-## Indy 2nd
+# Indy 2nd
 The most high end of all the Indy's.
 
 Probably a defective Dallas chip, the MAC address shows up as 'bad'.
