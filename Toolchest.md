@@ -53,4 +53,4 @@ The *resource* file can probably be used to modify some standard options (see th
 # References
 
 * [IRIX Interactive Desktop](https://en.wikipedia.org/wiki/IRIX_Interactive_Desktop) on wikipedia
-* [Toolchest(1X)](http://nixdoc.net/man-pages/IRIX/man1/toolchest.1.html) manpage#
+* [Toolchest(1X)](http://nixdoc.net/man-pages/IRIX/man1/toolchest.1.html) manpage
